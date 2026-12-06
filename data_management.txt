@@ -1,5 +1,4 @@
 - data management and system 
-
 - system data 
-
--  interuption here
+-  interuption here 
+- closing data here

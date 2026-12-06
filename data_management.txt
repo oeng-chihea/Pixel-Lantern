@@ -1,6 +1,1 @@
-
-- data management system
-- system data management system here 
-- dadawdawnjdjawndjawndjawndjawndjawnchjabcjkawndkawd
-- dawdjanwjdnawdnajwndjnwjndjnawjdawidij
-- dawdjanwjdnawdnajwndjnwjndjnawjdawidij 
+- Generating data here as a dummy data here
